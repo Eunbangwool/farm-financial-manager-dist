@@ -1,12 +1,12 @@
 {
-  "versionCode": 128,
-  "versionName": "0.9.43",
+  "versionCode": 129,
+  "versionName": "0.9.44",
   "apkUrl": "https://farm-financial-manager-prod.web.app/nongjangi.apk",
-  "notes": "주소 검색(카카오 우편번호) 서비스 주소 변경 대응 — 2027년 이후에도 택배 주소 검색이 되도록. 포스 화면 정리 포함.",
+  "notes": "건조벼 배치도 칸을 70칸까지 늘림(2026 입고 장부 반영)",
   "apollo": {
-    "versionCode": 10128,
-    "versionName": "0.9.43-apollo",
+    "versionCode": 10129,
+    "versionName": "0.9.44-apollo",
     "apkUrl": "https://farm-financial-manager-prod.web.app/nongjangi-apollo.apk",
-    "notes": "주소 검색(카카오 우편번호) 서비스 주소 변경 대응 — 2027년 이후에도 택배 주소 검색이 되도록. 포스 화면 정리 포함."
+    "notes": "건조벼 배치도 칸을 70칸까지 늘림(2026 입고 장부 반영)"
   }
 }
