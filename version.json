@@ -1,13 +1,13 @@
 {
-  "versionCode": 129,
-  "versionName": "0.9.44",
+  "versionCode": 130,
+  "versionName": "0.9.45",
   "apkUrl": "https://farm-financial-manager-prod.web.app/nongjangi.apk",
-  "notes": "건조벼 배치도 칸을 70칸까지 늘림(2026 입고 장부 반영)",
+  "notes": "건조벼 검색을 정미소건조·타건조장·추가매입 한 번에, 메일 화면 개선(지메일식 목록·첨부 열기와 보내기·원래 모양 본문·10MB 넘는 첨부는 드라이브 링크), 도정 조회 기간 안내, 포스 카드 대기 중 결제 취소 버튼과 +5만 버튼 수정",
   "apollo": {
-    "versionCode": 10129,
-    "versionName": "0.9.44-apollo",
+    "versionCode": 10130,
+    "versionName": "0.9.45-apollo",
     "apkUrl": "https://farm-financial-manager-prod.web.app/nongjangi-apollo.apk",
-    "notes": "건조벼 배치도 칸을 70칸까지 늘림(2026 입고 장부 반영)"
+    "notes": "건조벼 검색을 정미소건조·타건조장·추가매입 한 번에, 메일 화면 개선(지메일식 목록·첨부 열기와 보내기·원래 모양 본문·10MB 넘는 첨부는 드라이브 링크), 도정 조회 기간 안내, 포스 카드 대기 중 결제 취소 버튼과 +5만 버튼 수정"
   },
   "pcpos": {
     "versionCode": 17,
