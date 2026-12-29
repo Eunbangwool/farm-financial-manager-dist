@@ -8,5 +8,11 @@
     "versionName": "0.9.44-apollo",
     "apkUrl": "https://farm-financial-manager-prod.web.app/nongjangi-apollo.apk",
     "notes": "건조벼 배치도 칸을 70칸까지 늘림(2026 입고 장부 반영)"
+  },
+  "pcpos": {
+    "versionCode": 17,
+    "versionName": "1.4.0",
+    "msiUrl": "https://github.com/Eunbangwool/farm-financial-manager-dist/releases/download/pcpos-1.4.0/NongjangiPos-1.4.0.msi",
+    "notes": "문서 스캔 버튼 추가(복합기 양면 스캔 → PDF), 카드 단말 「연동 없이」 모드, 품목별 과세·면세"
   }
 }
